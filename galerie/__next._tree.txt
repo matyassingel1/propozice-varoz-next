@@ -1,0 +1,3 @@
+:HL["/propozice-varoz-next/_next/static/chunks/1611m_d7y_3a2.css","style"]
+:HL["https://fonts.googleapis.com/css2?family=Archivo:wght@300..900&family=Crimson+Pro:ital,wght@0,300..700;1,300..700&display=swap","style"]
+0:{"tree":{"name":"","param":null,"prefetchHints":16,"slots":{"children":{"name":"galerie","param":null,"prefetchHints":0,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":0,"slots":null}}}}},"staleTime":300,"buildId":"HMkcZIUwZ8DdElEzGeAQM"}

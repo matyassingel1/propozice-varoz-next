@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[54092,["/propozice-varoz-next/_next/static/chunks/15oi4cfxd..jd.js","/propozice-varoz-next/_next/static/chunks/06cne-95~cl0-.js"],"ViewportBoundary"]
+3:I[54092,["/propozice-varoz-next/_next/static/chunks/15oi4cfxd..jd.js","/propozice-varoz-next/_next/static/chunks/06cne-95~cl0-.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"VAROZ s.r.o. — stavební činnost, sádrokartony, výstavba hal | Česká Třebová"}],["$","meta","1",{"name":"description","content":"Stavební činnost od roku 1999, výstavba provozních hal od roku 2008. Sádrokartonářské, klempířské, pokrývačské a tesařské práce. Správa budov."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"HMkcZIUwZ8DdElEzGeAQM"}
